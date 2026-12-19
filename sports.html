@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sports | Manav Das</title>
+<meta name="description" content="Football, Kabaddi and Kho-Kho by Manav Das.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html#home">MANAV<span>.</span></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">Menu</button><nav class="links"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#sports">Sports</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="page"><div class="wrap">
+<a class="back" href="index.html#sports">← Back to home</a>
+<div class="kicker">Teamwork &amp; sportsmanship</div>
+<h1>Sports</h1>
+<p class="lead">Football (striker, ST/CF), Kabaddi and Kho-Kho. Participated in State-Level Football Games twice and won 3rd position in football.</p>
+<div class="meta"><span class="tag">Football</span><span class="tag">Kabaddi</span><span class="tag">Kho-Kho</span></div>
+<h2>Photos</h2>
+<div class="pics">
+<figure><img data-n="sp1" alt="Sports 1"></figure>
+<figure><img data-n="sp2" alt="Sports 2"></figure>
+<figure><img data-n="sp3" alt="Sports 3"></figure>
+<figure><img data-n="sp4" alt="Sports 4"></figure>
+<figure><img data-n="sp5" alt="Sports 5"></figure>
+<figure><img data-n="sp6" alt="Sports 6"></figure>
+</div>
+</div></main>
+<footer><div class="wrap foot"><span>© Manav Das</span><a href="index.html#home">Home ↑</a></div></footer>
+<script>
+const EX=['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
+document.querySelectorAll('img[data-n]').forEach(img=>{const n=img.dataset.n;let i=0;img.onerror=()=>{if(++i<EX.length)img.src='images/'+n+'.'+EX[i];else img.closest('figure').remove()};img.src='images/'+n+'.'+EX[0]});
+</script>
+</body>
+</html>

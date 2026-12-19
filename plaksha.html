@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plaksha University · YTS+ | Manav Das</title>
+<meta name="description" content="Plaksha University YTS+ High School Program, Robotics in Action.">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html#home">MANAV<span>.</span></a><button class="menu" onclick="document.querySelector('.links').classList.toggle('show')">Menu</button><nav class="links"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#events">Programs</a><a href="index.html#contact">Contact</a></nav></div></header>
+<main class="page"><div class="wrap">
+<a class="back" href="index.html#events">← Back to all programs</a>
+<div class="kicker">15-day programme</div>
+<h1>Plaksha University · YTS+</h1>
+<p class="lead">The 15-day YTS+ High School Program, where I worked in a team on the Robotics in Action project and built the Coconut Tree Climber.</p>
+<div class="meta"><span class="tag">Plaksha experience</span><span class="tag">Robotics in Action</span><span class="tag">1st · Ice-Breaking Activity</span><span class="tag">3rd · Treasure Hunt</span></div>
+<h2>Photos</h2>
+<div class="pics">
+<figure><img data-n="plu1" alt="Plaksha YTS+ 1"></figure>
+<figure><img data-n="plu2" alt="Plaksha YTS+ 2"></figure>
+<figure><img data-n="plu3" alt="Plaksha YTS+ 3"></figure>
+<figure><img data-n="plu4" alt="Plaksha YTS+ 4"></figure>
+<figure><img data-n="plu5" alt="Plaksha YTS+ 5"></figure>
+<figure><img data-n="plu6" alt="Plaksha YTS+ 6"></figure>
+<figure><img data-n="plu7" alt="Plaksha YTS+ 7"></figure>
+<figure><img data-n="plu8" alt="Plaksha YTS+ 8"></figure>
+</div>
+<div class="pagenav"><a href="index.html#events">← All programs</a><a href="kaushalam.html">Next event →</a></div>
+</div></main>
+<footer><div class="wrap foot"><span>© Manav Das</span><a href="index.html#home">Home ↑</a></div></footer>
+<script>
+const EX=['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
+document.querySelectorAll('img[data-n]').forEach(img=>{const n=img.dataset.n;let i=0;img.onerror=()=>{if(++i<EX.length)img.src='images/'+n+'.'+EX[i];else img.closest('figure').remove()};img.src='images/'+n+'.'+EX[0]});
+</script>
+</body>
+</html>
